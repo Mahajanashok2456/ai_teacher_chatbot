@@ -1,0 +1,5 @@
+{
+  "name": "Expensio",
+  "description": "A modern, visually appealing web application to track your personal expenses with category-based insights and charts. Add expenses, categorize them, and visualize your spending habits with an elegant dark-themed interface.",
+  "requestFramePermissions": []
+}
